@@ -11,3 +11,5 @@ Required stuff:
 + ruby 2.1.0 with bundler and rails installed, (rbenv or rvm recommended for manage this). 
 + Nodejs or set therubyracer gem in Gemfile in order to get your assets precompiled for production.  
 + Capistrano to deploy app (see capistrano section)
+
+let me know if you need help with the installation. 
