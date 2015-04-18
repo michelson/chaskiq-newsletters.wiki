@@ -29,8 +29,9 @@
        ]
     }
   }
-
+```
 #WITH DSN
+```
  {
      "notificationType":"Bounce",
      "bounce":{
@@ -57,9 +58,9 @@
         ]
      }
   }
-
+```
 #COMPLAINT
-
+```
  {
   "notificationType":"Complaint",
   "complaint":{
@@ -83,9 +84,9 @@
      ]
   }
   }
-
+```
 #DELIVERY
-
+```
   {
     "notificationType":"Delivery",
     "mail":{
