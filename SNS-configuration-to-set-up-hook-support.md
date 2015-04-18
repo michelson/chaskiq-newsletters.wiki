@@ -16,3 +16,8 @@ To configure this you have to tell SES that you want to use AMZ SNS notification
 ### 3) Create a new SNS topic to use later on SES configuration:
 
 ![](http://cl.ly/ahUQ/Image%202015-04-18%20at%202.34.14%20AM.png)
+
+### 4) subscribe to topic with hook
+
+when you are ready with the SNS topic you have to subscribe to that SNS topic and set up an url endpoint to receive the messages, that url will be your `domain.com/hooks ` note the /hooks path , if you have Chaskiq mounted as not root path , like `yourapp.com/chaskiq/` , then the url will be `yourapp.com/chaskiq/hooks`.
+When you do that amazon will try to verify the endpoint instanly.
